@@ -15,3 +15,10 @@ During the data import phase into Tableau, the following validations and type co
 - **Currency:** Sales and profit figures are assumed to be in the local currency (INR) based on the geographic focus.
 - **Discount:** The `discount` field is stored as a decimal (e.g., 0.2 represents a 20% discount).
 - **Delivery Timeline:** `delivery_days` is an absolute difference in days between `order_date` and `ship_date` and does not account for business vs. weekend days.
+
+## Screenshots
+![Main Dashboard](screenshots/full_dashboard.png)
+![Main Dashboard](screenshots/filter_interaction_view.png)
+![Main Dashboard](screenshots/category_profitability_view.png)
+![Main Dashboard](screenshots/regional_performance_view.png)
+![Main Dashboard](screenshots/sales_trend_view.png)
